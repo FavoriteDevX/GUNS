@@ -1,0 +1,23 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "guns:revolver_rounds",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "guns_revolver_rounds",
+      "minecraft:display_name": {
+        "value": ".357 Magnum Rounds"
+      },
+      "minecraft:max_stack_size": 64,
+      "minecraft:tags": {
+        "tags": [
+          "guns:ammo"
+        ]
+      }
+    }
+  }
+}

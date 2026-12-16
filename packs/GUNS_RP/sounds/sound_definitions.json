@@ -1,0 +1,366 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "guns.assault_rifle.fire": {
+      "category": "player",
+      "min_distance": 6.0,
+      "max_distance": 96.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/assault_rifle/fire_1",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/assault_rifle/fire_2",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/assault_rifle/fire_3",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.revolver.fire": {
+      "category": "player",
+      "min_distance": 6.0,
+      "max_distance": 96.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/revolver/fire_1",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/revolver/fire_2",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.fire": {
+      "category": "player",
+      "min_distance": 10.0,
+      "max_distance": 192.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/fire_1",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/sniper/fire_2",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.assault_rifle.mag_out": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/assault_rifle/mag_out",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.assault_rifle.mag_in": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/assault_rifle/mag_in",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.assault_rifle.charge": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/assault_rifle/charge",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.assault_rifle.equip": {
+      "category": "player",
+      "max_distance": 12.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/assault_rifle/equip",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.revolver.open": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/revolver/open",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.revolver.eject": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/revolver/eject",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.revolver.insert": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/revolver/insert",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.revolver.close": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/revolver/close",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.revolver.cock": {
+      "category": "player",
+      "max_distance": 12.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/revolver/cock",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.bolt": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/bolt",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.bolt_open": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/bolt_open",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.bolt_close": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/bolt_close",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.mag_out": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/mag_out",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.mag_in": {
+      "category": "player",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/mag_in",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.sniper.equip": {
+      "category": "player",
+      "max_distance": 12.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/sniper/equip",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.dry_fire": {
+      "category": "player",
+      "max_distance": 12.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/common/dry_fire",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.casing": {
+      "category": "player",
+      "max_distance": 12.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/common/casing_1",
+          "volume": 0.7,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/common/casing_2",
+          "volume": 0.7,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/common/casing_3",
+          "volume": 0.7,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.impact": {
+      "category": "neutral",
+      "max_distance": 32.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/common/impact_1",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/common/impact_2",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/common/impact_3",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.ricochet": {
+      "category": "neutral",
+      "max_distance": 40.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/common/ricochet_1",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        },
+        {
+          "name": "sounds/guns/common/ricochet_2",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.hit": {
+      "category": "ui",
+      "sounds": [
+        {
+          "name": "sounds/guns/common/hit",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.headshot": {
+      "category": "ui",
+      "sounds": [
+        {
+          "name": "sounds/guns/common/headshot",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.scope_in": {
+      "category": "ui",
+      "sounds": [
+        {
+          "name": "sounds/guns/common/scope_in",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.scope_out": {
+      "category": "ui",
+      "sounds": [
+        {
+          "name": "sounds/guns/common/scope_out",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.craft.gun": {
+      "category": "ui",
+      "sounds": [
+        {
+          "name": "sounds/guns/common/craft_gun",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.craft.ammo": {
+      "category": "ui",
+      "sounds": [
+        {
+          "name": "sounds/guns/common/craft_ammo",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    },
+    "guns.workbench.use": {
+      "category": "block",
+      "max_distance": 16.0,
+      "sounds": [
+        {
+          "name": "sounds/guns/workbench/use",
+          "volume": 1.0,
+          "load_on_low_memory": true
+        }
+      ]
+    }
+  }
+}

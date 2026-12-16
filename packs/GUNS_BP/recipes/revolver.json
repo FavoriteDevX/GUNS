@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "guns:revolver"
+    },
+    "tags": [
+      "guns:workbench"
+    ],
+    "pattern": [
+      "II",
+      "FI",
+      "I "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "F": {
+        "item": "minecraft:flint"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:flint"
+      }
+    ],
+    "result": {
+      "item": "guns:revolver",
+      "count": 1
+    }
+  }
+}

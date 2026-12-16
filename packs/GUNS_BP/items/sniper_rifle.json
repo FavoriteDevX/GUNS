@@ -1,0 +1,27 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "guns:sniper_rifle",
+      "menu_category": {
+        "category": "equipment"
+      }
+    },
+    "components": {
+      "minecraft:icon": "guns_sniper_rifle",
+      "minecraft:display_name": {
+        "value": "Sniper Rifle"
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:can_destroy_in_creative": false,
+      "minecraft:rarity": "epic",
+      "minecraft:tags": {
+        "tags": [
+          "guns:gun",
+          "guns:scoped"
+        ]
+      }
+    }
+  }
+}

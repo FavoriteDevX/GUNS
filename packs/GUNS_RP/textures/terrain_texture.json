@@ -1,0 +1,17 @@
+{
+  "resource_pack_name": "GUNS",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "guns_workbench_top": {
+      "textures": "textures/blocks/guns/gun_workbench_top"
+    },
+    "guns_workbench_side": {
+      "textures": "textures/blocks/guns/gun_workbench_side"
+    },
+    "guns_workbench_bottom": {
+      "textures": "textures/blocks/guns/gun_workbench_bottom"
+    }
+  }
+}

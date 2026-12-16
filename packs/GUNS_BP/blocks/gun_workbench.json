@@ -1,0 +1,42 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:block": {
+    "description": {
+      "identifier": "guns:gun_workbench",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:display_name": "tile.guns:gun_workbench.name",
+      "minecraft:crafting_table": {
+        "table_name": "tile.guns:gun_workbench.name",
+        "crafting_tags": [
+          "guns:workbench"
+        ]
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.5
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 6
+      },
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "guns_workbench_side",
+          "render_method": "opaque"
+        },
+        "up": {
+          "texture": "guns_workbench_top",
+          "render_method": "opaque"
+        },
+        "down": {
+          "texture": "guns_workbench_bottom",
+          "render_method": "opaque"
+        }
+      },
+      "minecraft:map_color": "#6f7378"
+    }
+  }
+}

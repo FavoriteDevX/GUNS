@@ -1,0 +1,36 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "guns:sniper_rifle"
+    },
+    "tags": [
+      "guns:workbench"
+    ],
+    "pattern": [
+      " S ",
+      "III",
+      "IFI"
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "F": {
+        "item": "minecraft:flint"
+      },
+      "S": {
+        "item": "minecraft:spyglass"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:spyglass"
+      }
+    ],
+    "result": {
+      "item": "guns:sniper_rifle",
+      "count": 1
+    }
+  }
+}

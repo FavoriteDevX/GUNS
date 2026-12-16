@@ -1,0 +1,24 @@
+{
+  "resource_pack_name": "GUNS",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "guns_assault_rifle": {
+      "textures": "textures/items/guns/assault_rifle"
+    },
+    "guns_revolver": {
+      "textures": "textures/items/guns/revolver"
+    },
+    "guns_sniper_rifle": {
+      "textures": "textures/items/guns/sniper_rifle"
+    },
+    "guns_rifle_rounds": {
+      "textures": "textures/items/guns/rifle_rounds"
+    },
+    "guns_revolver_rounds": {
+      "textures": "textures/items/guns/revolver_rounds"
+    },
+    "guns_sniper_rounds": {
+      "textures": "textures/items/guns/sniper_rounds"
+    }
+  }
+}

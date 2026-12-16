@@ -1,0 +1,33 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "guns:assault_rifle"
+    },
+    "tags": [
+      "guns:workbench"
+    ],
+    "pattern": [
+      " II",
+      "IFI",
+      "II "
+    ],
+    "key": {
+      "I": {
+        "item": "minecraft:iron_ingot"
+      },
+      "F": {
+        "item": "minecraft:flint"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:flint"
+      }
+    ],
+    "result": {
+      "item": "guns:assault_rifle",
+      "count": 1
+    }
+  }
+}

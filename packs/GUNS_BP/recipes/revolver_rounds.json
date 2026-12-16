@@ -1,0 +1,29 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "guns:revolver_rounds"
+    },
+    "tags": [
+      "guns:workbench"
+    ],
+    "pattern": [
+      "N",
+      "N"
+    ],
+    "key": {
+      "N": {
+        "item": "minecraft:iron_nugget"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:iron_nugget"
+      }
+    ],
+    "result": {
+      "item": "guns:revolver_rounds",
+      "count": 8
+    }
+  }
+}

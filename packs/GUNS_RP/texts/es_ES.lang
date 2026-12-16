@@ -1,0 +1,10 @@
+## GUNS: Depths of Danger
+tile.guns:gun_workbench.name=Gun Workbench
+item.guns:assault_rifle=Assault Rifle
+item.guns:revolver=Revolver
+item.guns:sniper_rifle=Sniper Rifle
+item.guns:rifle_rounds=5.56mm Rifle Rounds
+item.guns:revolver_rounds=.357 Magnum Rounds
+item.guns:sniper_rounds=.50 BMG Sniper Rounds
+pack.name=GUNS: Depths of Danger
+pack.description=Craftable firearms with realistic gunshots, reloads and ballistics.

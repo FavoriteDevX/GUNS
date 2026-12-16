@@ -1,0 +1,61 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "GUNS: Depths of Danger §7(Behavior)",
+    "description": "Craftable firearms with realistic gunshots, reloads and ballistics.\n§7Assault Rifle • Revolver • Sniper Rifle",
+    "uuid": "03e53c75-aa2f-41a2-a397-e002b39f3bcd",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      90
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "07eb91c5-faaf-4dbf-a5e1-5a783aa001b0",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "b0cb5bc8-742d-4bf9-bd9e-a9894e529d27",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "0fb3fafe-5faf-4464-a690-8b308fb663bf",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "GUNS: Depths of Danger"
+    ],
+    "license": "All rights reserved",
+    "product_type": "addon"
+  }
+}
