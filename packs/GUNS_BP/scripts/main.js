@@ -513,7 +513,7 @@ function startReload(player, gunId, def, now) {
     return false;
   }
   if (!isCreative(player) && countItem(player, def.ammo) <= 0) {
-    notify(player, `§cNo ${def.ammoName} rounds! §7Craft them at a Gun Workbench.`);
+    notify(player, `§cNo ${def.ammoName} rounds! §7Craft them from iron nuggets.`);
     return false;
   }
   st.reload = { gunId, start: now, end: now + def.reloadTicks, slot: player.selectedSlotIndex, next: 0 };

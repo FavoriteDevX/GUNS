@@ -55,7 +55,7 @@ The action bar shows the weapon, rounds in the magazine, reserve ammo and reload
 
 Everything is made from **iron ingots and flint**. The Sniper Rifle also needs a **spyglass**, because it is the precision weapon. Bullets are made from **iron nuggets**.
 
-### 1. Gun Workbench (any Crafting Table)
+### 1. Gun Workbench (optional, any Crafting Table)
 
 ```
 [Iron Ingot] [Iron Ingot]     [Iron Ingot]
@@ -63,7 +63,7 @@ Everything is made from **iron ingots and flint**. The Sniper Rifle also needs a
 [Iron Ingot] [    empty     ] [Iron Ingot]
 ```
 
-Place it and open it to hear the gunsmith's tools. **Ammunition is crafted only here.** Guns can be made here or on any regular Crafting Table.
+It is optional: every gun and every bullet can be made on a regular Crafting Table too. The workbench is a themed crafting station that plays gunsmith tool sounds when you open it.
 
 ### 2. Guns (regular Crafting Table or Gun Workbench)
 
@@ -88,7 +88,7 @@ Place it and open it to hear the gunsmith's tools. **Ammunition is crafted only 
 [Iron Ingot] [Flint]      [Iron Ingot]
 ```
 
-### 3. Ammunition (Gun Workbench)
+### 3. Ammunition (regular Crafting Table or Gun Workbench)
 
 | Result | Recipe |
 |---|---|

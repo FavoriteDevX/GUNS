@@ -5,6 +5,7 @@
       "identifier": "guns:rifle_rounds"
     },
     "tags": [
+      "crafting_table",
       "guns:workbench"
     ],
     "pattern": [

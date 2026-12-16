@@ -5,6 +5,7 @@
       "identifier": "guns:revolver_rounds"
     },
     "tags": [
+      "crafting_table",
       "guns:workbench"
     ],
     "pattern": [
