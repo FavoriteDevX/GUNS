@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "guns_ammo",
+  "key": {
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "N",
+    "N"
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 8,
+    "components": {
+      "minecraft:item_model": "guns:revolver_rounds",
+      "minecraft:item_name": {
+        "translate": "item.guns.revolver_rounds",
+        "fallback": ".357 Magnum Rounds"
+      },
+      "minecraft:custom_data": {
+        "guns": {
+          "ammo": "revolver",
+          "kind": "ammo"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "text": "Revolver ammunition",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "!minecraft:food": {},
+      "!minecraft:consumable": {}
+    }
+  }
+}

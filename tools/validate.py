@@ -104,6 +104,52 @@ for pid in sorted(set(re.findall(r'"(guns:[a-z_]+)"', script))):
 # block sounds + lang
 check(os.path.exists(os.path.join(RP, "texts", "en_US.lang")), "missing en_US.lang")
 
+# ---------------------------------------------------------------- Java Edition
+JDP = os.path.join(ROOT, "java", "GUNS_DP")
+JRP = os.path.join(ROOT, "java", "GUNS_RP")
+jjson = {}
+for base in (JDP, JRP):
+    for p in glob.glob(os.path.join(base, "**", "*.json"), recursive=True) + [os.path.join(base, "pack.mcmeta")]:
+        jjson[p] = load(p)
+functions = {}
+for p in glob.glob(os.path.join(JDP, "data", "*", "function", "**", "*.mcfunction"), recursive=True):
+    rel = os.path.relpath(p, os.path.join(JDP, "data"))
+    ns, _, rest = rel.split(os.sep, 2)
+    functions[f"{ns}:{rest[:-len('.mcfunction')].replace(os.sep, '/')}"] = open(p, encoding="utf-8").read()
+java_sounds = jjson[os.path.join(JRP, "assets", "guns", "sounds.json")]
+for sid, d in java_sounds.items():
+    for s in d["sounds"]:
+        name = (s["name"] if isinstance(s, dict) else s).split(":", 1)[1]
+        check(os.path.exists(os.path.join(JRP, "assets", "guns", "sounds", name + ".ogg")),
+              f"java sound {sid}: missing {name}.ogg")
+refs = " ".join(functions.values()) + " ".join(json.dumps(v) for v in jjson.values())
+for fid in sorted(set(re.findall(r"function (guns:[a-z_/]+)", refs)) | set(re.findall(r'"function": "(guns:[a-z_/]+)"', refs))):
+    check(fid in functions, f"java: unknown function {fid}")
+for sid in sorted(set(re.findall(r"playsound guns:([a-z_.]+)", refs)) | set(re.findall(r'"sound_id": "guns:([a-z_.]+)"', refs))):
+    check(sid in java_sounds, f"java: undefined sound guns:{sid}")
+for tag in ("load", "tick"):
+    for fid in jjson[os.path.join(JDP, "data", "minecraft", "tags", "function", tag + ".json")]["values"]:
+        check(fid in functions, f"java: #{tag} lists unknown function {fid}")
+for model_id in sorted(set(re.findall(r'"minecraft:item_model": "guns:([a-z_]+)"', refs))):
+    item = os.path.join(JRP, "assets", "guns", "items", model_id + ".json")
+    check(os.path.exists(item), f"java: no item model definition for guns:{model_id}")
+    if os.path.exists(item):
+        model = jjson[item]["model"]["model"].split(":", 1)[1]
+        mpath = os.path.join(JRP, "assets", "guns", "models", model + ".json")
+        check(os.path.exists(mpath), f"java: missing model {model}")
+        if os.path.exists(mpath):
+            tex = jjson[mpath]["textures"]["layer0"].split(":", 1)[1]
+            check(os.path.exists(os.path.join(JRP, "assets", "guns", "textures", tex + ".png")),
+                  f"java: missing texture {tex}.png")
+for p in glob.glob(os.path.join(JDP, "data", "guns", "recipe", "*.json")):
+    r = jjson[p]
+    used = set("".join(r["pattern"])) - {" "}
+    check(used == set(r["key"]), f"java recipe {os.path.basename(p)}: pattern/key mismatch")
+    check(len({len(row) for row in r["pattern"]}) == 1, f"java recipe {os.path.basename(p)}: rows differ in width")
+lang = jjson[os.path.join(JRP, "assets", "guns", "lang", "en_us.json")]
+for key in sorted(set(re.findall(r'"translate": "([a-z_.]+)"', refs))):
+    check(key in lang, f"java: missing translation {key}")
+
 if errors:
     print("FAILED:")
     for e in errors:
@@ -111,3 +157,4 @@ if errors:
     sys.exit(1)
 print(f"OK: {len(jsons)} JSON files, {len(items)} items, {len(blocks)} block(s), "
       f"{len(sdefs)} sound events, {len(particles)} particles")
+print(f"OK (Java): {len(jjson)} JSON files, {len(functions)} functions, {len(java_sounds)} sound events")

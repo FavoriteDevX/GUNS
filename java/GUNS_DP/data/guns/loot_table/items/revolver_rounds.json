@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "guns:revolver_rounds",
+                "minecraft:item_name": {
+                  "translate": "item.guns.revolver_rounds",
+                  "fallback": ".357 Magnum Rounds"
+                },
+                "minecraft:custom_data": {
+                  "guns": {
+                    "ammo": "revolver",
+                    "kind": "ammo"
+                  }
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Revolver ammunition",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "!minecraft:food": {},
+                "!minecraft:consumable": {}
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "guns",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:flint"
+  },
+  "pattern": [
+    "II",
+    "FI",
+    "I "
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "guns:revolver",
+      "minecraft:item_name": {
+        "translate": "item.guns.revolver",
+        "fallback": "Revolver"
+      },
+      "minecraft:custom_data": {
+        "guns": {
+          "id": "revolver",
+          "kind": "gun"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:rarity": "uncommon",
+      "minecraft:lore": [
+        {
+          "text": "Semi-auto • 6-round cylinder",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Ammo: .357 Magnum Rounds",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Use to fire • Double-tap Sneak to reload",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "!minecraft:food": {},
+      "minecraft:consumable": {
+        "consume_seconds": 100000,
+        "animation": "none",
+        "sound": {
+          "sound_id": "guns:silence"
+        },
+        "has_consume_particles": false
+      },
+      "minecraft:use_effects": {
+        "can_sprint": true,
+        "speed_multiplier": 0.9,
+        "interact_vibrations": true
+      }
+    }
+  }
+}

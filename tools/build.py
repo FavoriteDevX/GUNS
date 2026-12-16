@@ -8,6 +8,10 @@ Creates in dist/:
   GUNS-Depths-of-Danger_server.zip   (folder layout for dedicated servers
                                       and hosting panels, with the world
                                       pack lists already filled in)
+  GUNS-Depths-of-Danger_Java_DataPack.zip      (Java Edition data pack)
+  GUNS-Depths-of-Danger_Java_ResourcePack.zip  (Java Edition resource pack)
+
+Run tools/build_java.py first if you changed the Java tables.
 
 Usage: python3 tools/build.py
 """
@@ -77,6 +81,11 @@ def main():
         add_text(zf, "world_behavior_packs.json", json.dumps(entry(bp), indent=2) + "\n")
         add_text(zf, "world_resource_packs.json", json.dumps(entry(rp), indent=2) + "\n")
         add_text(zf, "INSTALL.txt", SERVER_README)
+    # Java Edition: pack.mcmeta must sit at the root of each zip
+    java = os.path.join(ROOT, "java")
+    for folder, suffix in (("GUNS_DP", "_Java_DataPack"), ("GUNS_RP", "_Java_ResourcePack")):
+        with zipfile.ZipFile(os.path.join(DIST, NAME + suffix + ".zip"), "w") as zf:
+            add_dir(zf, os.path.join(java, folder), "")
     for f in sorted(os.listdir(DIST)):
         print(f"dist/{f}  {os.path.getsize(os.path.join(DIST, f)) // 1024} KiB")
 

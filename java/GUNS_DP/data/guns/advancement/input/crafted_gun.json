@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "assault_rifle": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "guns:assault_rifle"
+      }
+    },
+    "revolver": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "guns:revolver"
+      }
+    },
+    "sniper_rifle": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "guns:sniper_rifle"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "assault_rifle",
+      "revolver",
+      "sniper_rifle"
+    ]
+  ],
+  "rewards": {
+    "function": "guns:input/crafted_gun"
+  }
+}

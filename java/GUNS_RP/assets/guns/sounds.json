@@ -1,0 +1,247 @@
+{
+  "assault_rifle.fire": {
+    "sounds": [
+      {
+        "name": "guns:assault_rifle/fire_1"
+      },
+      {
+        "name": "guns:assault_rifle/fire_2"
+      },
+      {
+        "name": "guns:assault_rifle/fire_3"
+      }
+    ],
+    "subtitle": "subtitles.guns.assault_rifle.fire"
+  },
+  "revolver.fire": {
+    "sounds": [
+      {
+        "name": "guns:revolver/fire_1"
+      },
+      {
+        "name": "guns:revolver/fire_2"
+      }
+    ],
+    "subtitle": "subtitles.guns.revolver.fire"
+  },
+  "sniper.fire": {
+    "sounds": [
+      {
+        "name": "guns:sniper/fire_1"
+      },
+      {
+        "name": "guns:sniper/fire_2"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.fire"
+  },
+  "assault_rifle.mag_out": {
+    "sounds": [
+      {
+        "name": "guns:assault_rifle/mag_out"
+      }
+    ],
+    "subtitle": "subtitles.guns.assault_rifle.mag_out"
+  },
+  "assault_rifle.mag_in": {
+    "sounds": [
+      {
+        "name": "guns:assault_rifle/mag_in"
+      }
+    ],
+    "subtitle": "subtitles.guns.assault_rifle.mag_in"
+  },
+  "assault_rifle.charge": {
+    "sounds": [
+      {
+        "name": "guns:assault_rifle/charge"
+      }
+    ],
+    "subtitle": "subtitles.guns.assault_rifle.charge"
+  },
+  "assault_rifle.equip": {
+    "sounds": [
+      {
+        "name": "guns:assault_rifle/equip"
+      }
+    ],
+    "subtitle": "subtitles.guns.assault_rifle.equip"
+  },
+  "revolver.open": {
+    "sounds": [
+      {
+        "name": "guns:revolver/open"
+      }
+    ],
+    "subtitle": "subtitles.guns.revolver.open"
+  },
+  "revolver.eject": {
+    "sounds": [
+      {
+        "name": "guns:revolver/eject"
+      }
+    ],
+    "subtitle": "subtitles.guns.revolver.eject"
+  },
+  "revolver.insert": {
+    "sounds": [
+      {
+        "name": "guns:revolver/insert"
+      }
+    ],
+    "subtitle": "subtitles.guns.revolver.insert"
+  },
+  "revolver.close": {
+    "sounds": [
+      {
+        "name": "guns:revolver/close"
+      }
+    ],
+    "subtitle": "subtitles.guns.revolver.close"
+  },
+  "revolver.cock": {
+    "sounds": [
+      {
+        "name": "guns:revolver/cock"
+      }
+    ],
+    "subtitle": "subtitles.guns.revolver.cock"
+  },
+  "sniper.bolt": {
+    "sounds": [
+      {
+        "name": "guns:sniper/bolt"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.bolt"
+  },
+  "sniper.bolt_open": {
+    "sounds": [
+      {
+        "name": "guns:sniper/bolt_open"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.bolt_open"
+  },
+  "sniper.bolt_close": {
+    "sounds": [
+      {
+        "name": "guns:sniper/bolt_close"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.bolt_close"
+  },
+  "sniper.mag_out": {
+    "sounds": [
+      {
+        "name": "guns:sniper/mag_out"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.mag_out"
+  },
+  "sniper.mag_in": {
+    "sounds": [
+      {
+        "name": "guns:sniper/mag_in"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.mag_in"
+  },
+  "sniper.equip": {
+    "sounds": [
+      {
+        "name": "guns:sniper/equip"
+      }
+    ],
+    "subtitle": "subtitles.guns.sniper.equip"
+  },
+  "dry_fire": {
+    "sounds": [
+      {
+        "name": "guns:common/dry_fire"
+      }
+    ],
+    "subtitle": "subtitles.guns.dry_fire"
+  },
+  "casing": {
+    "sounds": [
+      {
+        "name": "guns:common/casing_1",
+        "volume": 0.7
+      },
+      {
+        "name": "guns:common/casing_2",
+        "volume": 0.7
+      },
+      {
+        "name": "guns:common/casing_3",
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.guns.casing"
+  },
+  "impact": {
+    "sounds": [
+      {
+        "name": "guns:common/impact_1"
+      },
+      {
+        "name": "guns:common/impact_2"
+      },
+      {
+        "name": "guns:common/impact_3"
+      }
+    ],
+    "subtitle": "subtitles.guns.impact"
+  },
+  "ricochet": {
+    "sounds": [
+      {
+        "name": "guns:common/ricochet_1"
+      },
+      {
+        "name": "guns:common/ricochet_2"
+      }
+    ],
+    "subtitle": "subtitles.guns.ricochet"
+  },
+  "hit": {
+    "sounds": [
+      {
+        "name": "guns:common/hit"
+      }
+    ],
+    "subtitle": "subtitles.guns.hit"
+  },
+  "headshot": {
+    "sounds": [
+      {
+        "name": "guns:common/headshot"
+      }
+    ],
+    "subtitle": "subtitles.guns.headshot"
+  },
+  "craft.gun": {
+    "sounds": [
+      {
+        "name": "guns:common/craft_gun"
+      }
+    ],
+    "subtitle": "subtitles.guns.craft.gun"
+  },
+  "craft.ammo": {
+    "sounds": [
+      {
+        "name": "guns:common/craft_ammo"
+      }
+    ],
+    "subtitle": "subtitles.guns.craft.ammo"
+  },
+  "silence": {
+    "sounds": [
+      {
+        "name": "guns:common/silence"
+      }
+    ]
+  }
+}

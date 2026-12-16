@@ -1,0 +1,32 @@
+{
+  "criteria": {
+    "rifle_rounds": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "guns:rifle_rounds"
+      }
+    },
+    "revolver_rounds": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "guns:revolver_rounds"
+      }
+    },
+    "sniper_rounds": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "guns:sniper_rounds"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "rifle_rounds",
+      "revolver_rounds",
+      "sniper_rounds"
+    ]
+  ],
+  "rewards": {
+    "function": "guns:input/crafted_ammo"
+  }
+}

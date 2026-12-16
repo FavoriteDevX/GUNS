@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "guns",
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "F": "minecraft:flint"
+  },
+  "pattern": [
+    " II",
+    "IFI",
+    "II "
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "guns:assault_rifle",
+      "minecraft:item_name": {
+        "translate": "item.guns.assault_rifle",
+        "fallback": "Assault Rifle"
+      },
+      "minecraft:custom_data": {
+        "guns": {
+          "id": "assault_rifle",
+          "kind": "gun"
+        }
+      },
+      "minecraft:max_stack_size": 1,
+      "minecraft:rarity": "rare",
+      "minecraft:lore": [
+        {
+          "text": "Full auto • 30-round magazine",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Ammo: 5.56mm Rifle Rounds",
+          "color": "gray",
+          "italic": false
+        },
+        {
+          "text": "Hold Use to fire • Double-tap Sneak to reload",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "!minecraft:food": {},
+      "minecraft:consumable": {
+        "consume_seconds": 100000,
+        "animation": "none",
+        "sound": {
+          "sound_id": "guns:silence"
+        },
+        "has_consume_particles": false
+      },
+      "minecraft:use_effects": {
+        "can_sprint": false,
+        "speed_multiplier": 0.7,
+        "interact_vibrations": true
+      }
+    }
+  }
+}

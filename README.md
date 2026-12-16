@@ -151,3 +151,89 @@ packs/GUNS_RP/       resource pack: textures, sounds, particles, language files
 tools/               texture extraction, icon drawing, sound synthesis, validation, packaging
 dist/                ready-to-install .mcaddon / .mcpack files and a server bundle
 ```
+
+## Java Edition
+
+Bedrock add-ons cannot run on Java Edition, so this repository also ships a separate **Java Edition version**: a data pack plus a resource pack in `java/`. It has the same three guns, the same art and sounds, and the same recipes, and it uses no mods.
+
+**Requires Minecraft Java Edition 26.4** (data pack format 129, resource pack format 104). Older 26.x releases use a different data format and are not supported.
+
+### Installing
+
+| File (in `dist/`) | What it is |
+|---|---|
+| `GUNS-Depths-of-Danger_Java_DataPack.zip` | Guns, ammo, recipes and the shooting logic |
+| `GUNS-Depths-of-Danger_Java_ResourcePack.zip` | Gun models, textures, sounds and English names |
+
+1. **Resource pack:** *Options → Resource Packs → Open Pack Folder*. Drop the zip into that folder and move the pack to *Selected*.
+2. **Data pack, new world:** *Create New World → More → Data Packs*. Drag the zip into the window and move the pack to *Selected*.
+3. **Data pack, existing world:** put the zip in `.minecraft/saves/<world>/datapacks/`, then run `/reload` in the world (cheats on) or reopen the world.
+
+**Servers:** put the data pack zip in `world/datapacks/` and restart or `/reload`. Then do one of these:
+- Host the resource pack zip and set `resource-pack=<download URL>` and `resource-pack-sha1=<sha1>` in `server.properties`. Add `require-resource-pack=true` if you want to force it.
+- Let each player install the resource pack themselves.
+
+Without the resource pack the guns still work, but they show the missing-texture icon and fire silently.
+
+### Getting the guns
+
+- **Crafting:** the same recipes as Bedrock (see [Crafting](#crafting)), all on the vanilla **Crafting Table**. Guns use iron ingots and flint, and the Sniper Rifle also needs a spyglass. Ammunition uses iron nuggets. The recipes appear in the recipe book once you pick up flint, iron ingots, a spyglass or iron nuggets.
+- **Creative / operators:** custom items cannot appear in the creative inventory, so use:
+  - `/function guns:give/all` for every gun plus a stack of each ammo;
+  - `/function guns:give/assault_rifle` (likewise `revolver`, `sniper_rifle`, `rifle_rounds`, `revolver_rounds`, `sniper_rounds`) for a single item.
+
+### Controls (Java)
+
+| | Assault Rifle | Revolver | Sniper Rifle |
+|---|---|---|---|
+| **Fire** | Hold right-click for full auto. A single click fires a 3-round burst. | Right-click (one shot per click) | Hold right-click to raise the scope (real spyglass zoom), release to fire |
+| **Aim** | Sneak to tighten the spread | Sneak to tighten the spread | Scope for at least 0.4 s for a perfectly accurate shot |
+| **Reload** | Double-tap Sneak, or fire with an empty magazine | same | same |
+
+- Every gun starts empty. The first trigger pull reloads if you carry the right ammunition.
+- Right-clicking a block that opens (chest, door…) uses the block. Sneak + right-click to fire at it.
+- The action bar shows the magazine, the ammunition you carry, reload progress and the controls.
+
+### Differences from the Bedrock version
+
+- **No Gun Workbench.** A data pack cannot add a block with its own crafting grid, so everything is crafted on the vanilla Crafting Table.
+- **Particles** are vanilla ones: flames and smoke at the muzzle, dust tracers, sparks on stone and metal.
+- **Recoil** kicks the camera up instead of shaking it.
+- **Items** are vanilla items with custom data:
+  - Assault Rifle and Revolver: a poisonous potato that can no longer be eaten.
+  - Sniper Rifle: a spyglass, which is what gives it the real zoom.
+  - Ammunition: a poisonous potato that can no longer be eaten.
+
+  None of them is an ingredient in a vanilla recipe. The one exception: the sniper still counts as a spyglass in its own recipe, so keep it out of that crafting grid.
+- **Death messages** read "*Player* was shot by *Shooter*" (with the resource pack).
+- **Glass:** bullets break glass. To turn that off: `/scoreboard players set #break_glass guns.config 0`.
+- **Uninstall:** run `/function guns:uninstall`, then disable the data pack.
+
+### Notes
+
+- **Tested in-game:** the gameplay was tested on Mojang's official GameTest server for 26.4 with a simulated player, 46 checks. They cover:
+  - exact damage, headshots, piercing, glass, walls and pets;
+  - full auto, bursts, semi-auto, scope-and-release and double-tap reloads;
+  - every crafting recipe.
+
+  Run them yourself with `tools/java_test/run_tests.py`.
+- **Not tested in the game client:** how the guns sit in the hand. The display angles were calculated so the muzzle points forward. Adjust `display_for()` in `tools/build_java.py` if they look off.
+- **Shared state:** magazines are stored per player and per weapon type, and the fire delay carries over when you swap guns. Swapping right after a sniper shot does not skip the bolt cycle.
+
+### Building and testing the Java version
+
+```bash
+python3 tools/build_java.py          # regenerates java/GUNS_DP and java/GUNS_RP from the tables in the script
+python3 tools/validate.py            # checks both editions
+python3 tools/build.py               # also writes the two Java zips to dist/
+python3 tools/java_test/run_tests.py # optional in-game tests (see below)
+```
+
+`run_tests.py` downloads Mojang's official 26.4 server and Java runtime into `.cache/` the first time. Running Minecraft server software means accepting the [Minecraft EULA](https://aka.ms/MinecraftEULA).
+
+```
+java/GUNS_DP/        Java data pack: recipes, loot tables, advancements, damage type, functions
+java/GUNS_RP/        Java resource pack: item models, textures, sounds, en_us names
+tools/build_java.py  generator for both Java packs (weapon stats live here)
+tools/java_test/     GameTest data pack and mock-player harness
+```

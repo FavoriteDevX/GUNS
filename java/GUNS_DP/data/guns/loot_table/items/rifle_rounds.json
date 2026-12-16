@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "guns:rifle_rounds",
+                "minecraft:item_name": {
+                  "translate": "item.guns.rifle_rounds",
+                  "fallback": "5.56mm Rifle Rounds"
+                },
+                "minecraft:custom_data": {
+                  "guns": {
+                    "ammo": "rifle",
+                    "kind": "ammo"
+                  }
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Assault Rifle ammunition",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "!minecraft:food": {},
+                "!minecraft:consumable": {}
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

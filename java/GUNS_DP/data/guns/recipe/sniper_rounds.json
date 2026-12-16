@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "group": "guns_ammo",
+  "key": {
+    "N": "minecraft:iron_nugget"
+  },
+  "pattern": [
+    "N",
+    "N",
+    "N"
+  ],
+  "result": {
+    "id": "minecraft:poisonous_potato",
+    "count": 4,
+    "components": {
+      "minecraft:item_model": "guns:sniper_rounds",
+      "minecraft:item_name": {
+        "translate": "item.guns.sniper_rounds",
+        "fallback": ".50 BMG Sniper Rounds"
+      },
+      "minecraft:custom_data": {
+        "guns": {
+          "ammo": "sniper",
+          "kind": "ammo"
+        }
+      },
+      "minecraft:lore": [
+        {
+          "text": "Sniper Rifle ammunition",
+          "color": "gray",
+          "italic": false
+        }
+      ],
+      "!minecraft:food": {},
+      "!minecraft:consumable": {}
+    }
+  }
+}

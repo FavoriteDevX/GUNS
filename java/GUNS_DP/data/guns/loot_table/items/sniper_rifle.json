@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spyglass",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "guns:sniper_rifle",
+                "minecraft:item_name": {
+                  "translate": "item.guns.sniper_rifle",
+                  "fallback": "Sniper Rifle"
+                },
+                "minecraft:custom_data": {
+                  "guns": {
+                    "id": "sniper_rifle",
+                    "kind": "gun"
+                  }
+                },
+                "minecraft:max_stack_size": 1,
+                "minecraft:rarity": "epic",
+                "minecraft:lore": [
+                  {
+                    "text": "Bolt action • 5-round magazine • Pierces 2 targets",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "Ammo: .50 BMG Sniper Rounds",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "Hold Use to scope, release to fire • Double-tap Sneak to reload",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

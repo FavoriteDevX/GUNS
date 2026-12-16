@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:poisonous_potato",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_model": "guns:sniper_rounds",
+                "minecraft:item_name": {
+                  "translate": "item.guns.sniper_rounds",
+                  "fallback": ".50 BMG Sniper Rounds"
+                },
+                "minecraft:custom_data": {
+                  "guns": {
+                    "ammo": "sniper",
+                    "kind": "ammo"
+                  }
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Sniper Rifle ammunition",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ],
+                "!minecraft:food": {},
+                "!minecraft:consumable": {}
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": 64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
