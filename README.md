@@ -5,8 +5,6 @@
 
 ---
 
-# GUNS: Depths of Danger — Minecraft Bedrock Add-On
-
 Three craftable firearms for **Minecraft Bedrock Edition** with procedurally designed, weapon-specific gunshots, staged reload sounds, ballistics, headshots, recoil, tracers and an ammo HUD. No experimental toggles required.
 
 | | Weapon | Fire mode | Ammo | Magazine | Damage (headshot) | Special |
