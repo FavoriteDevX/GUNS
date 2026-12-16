@@ -5,6 +5,7 @@
       "identifier": "guns:sniper_rifle"
     },
     "tags": [
+      "crafting_table",
       "guns:workbench"
     ],
     "pattern": [

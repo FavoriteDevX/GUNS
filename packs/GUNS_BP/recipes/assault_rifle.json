@@ -5,6 +5,7 @@
       "identifier": "guns:assault_rifle"
     },
     "tags": [
+      "crafting_table",
       "guns:workbench"
     ],
     "pattern": [

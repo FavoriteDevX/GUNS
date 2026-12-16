@@ -20,9 +20,25 @@ Damage is in half-hearts (a zombie has 20).
 ## Installation
 
 1. Download [`dist/GUNS-Depths-of-Danger.mcaddon`](dist/GUNS-Depths-of-Danger.mcaddon) and open it. Minecraft imports both packs automatically.
-   (Separate packs are also available: `dist/GUNS-Depths-of-Danger_BP.mcpack` and `dist/GUNS-Depths-of-Danger_RP.mcpack`.)
-2. Create or edit a world → **Behavior Packs** → activate **GUNS: Depths of Danger**. The resource pack is applied with it.
+   (Separate packs are also available: `dist/GUNS-Depths-of-Danger_BP.mcpack` and `dist/GUNS-Depths-of-Danger_RP.mcpack`. If you install them one by one, import **both**.)
+2. Create or edit a world and activate **GUNS: Depths of Danger** from either menu:
+   - **Behavior Packs**, or
+   - **Resource Packs**.
+
+   The two packs depend on each other, so turning on one should turn on the other. If it does not, open the other menu and activate it there too.
 3. Requires Minecraft Bedrock **1.21.90 or newer** (every 26.x release, including 26.6, qualifies). No experiments, no cheats.
+
+> **Why both packs?** The resource pack only holds textures, sounds and particles. The guns, recipes and shooting script are in the behavior pack. This is a Minecraft rule: a resource pack on its own cannot add items or run scripts. For the same reason, **Settings → Global Resources** is not enough on its own: the add-on must be active **in the world**.
+
+### Servers, Realms and hosting panels
+
+- **Dedicated server / hosting panel** (Bedrock Dedicated Server, Aternos-style "Resource Packs" uploads and similar): use [`dist/GUNS-Depths-of-Danger_server.zip`](dist/GUNS-Depths-of-Danger_server.zip). It contains:
+  - `behavior_packs/GUNS_BP` and `resource_packs/GUNS_RP`, ready to upload;
+  - `world_behavior_packs.json` and `world_resource_packs.json` with the pack IDs already filled in;
+  - an `INSTALL.txt` with the steps.
+
+  Set `texturepack-required=true` in `server.properties` so every player downloads the sounds and textures.
+- **Realms**: activate the add-on in the world on your device (step 2), then upload or replace the Realm world with it.
 
 ## Controls
 
@@ -47,9 +63,9 @@ Everything is made from **iron ingots and flint**. The Sniper Rifle also needs a
 [Iron Ingot] [    empty     ] [Iron Ingot]
 ```
 
-Place it and open it: all guns and ammunition are crafted here (and it sounds like a gunsmith's bench).
+Place it and open it to hear the gunsmith's tools. **Ammunition is crafted only here.** Guns can be made here or on any regular Crafting Table.
 
-### 2. Guns (Gun Workbench)
+### 2. Guns (regular Crafting Table or Gun Workbench)
 
 **Revolver**: 4 Iron Ingots + 1 Flint
 ```
@@ -124,7 +140,7 @@ python3 tools/extract_sprites.py   # art/source/*.png  -> gun textures
 python3 tools/draw_icons.py        # ammo, workbench and pack icons
 python3 tools/generate_sounds.py   # all .ogg sounds
 python3 tools/validate.py          # checks every reference resolves
-python3 tools/build.py             # dist/*.mcaddon and *.mcpack
+python3 tools/build.py             # dist/*.mcaddon, *.mcpack and the server zip
 ```
 
 ## Project layout
@@ -135,5 +151,5 @@ art/preview/         enlarged previews of the in-game textures
 packs/GUNS_BP/       behavior pack: items, Gun Workbench block, recipes, scripts
 packs/GUNS_RP/       resource pack: textures, sounds, particles, language files
 tools/               texture extraction, icon drawing, sound synthesis, validation, packaging
-dist/                ready-to-install .mcaddon / .mcpack files
+dist/                ready-to-install .mcaddon / .mcpack files and a server bundle
 ```
